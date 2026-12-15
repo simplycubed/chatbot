@@ -13,5 +13,12 @@ updates:
     schedule:
       interval: weekly
     groups:
+      # typescript-eslint accepts TypeScript >=4.8.4 <6.1.0. Keep TypeScript in its
+      # own group so a 7.x bump does not fail the rest of the dev-dependency update.
       dev-dependencies:
         dependency-type: development
+        exclude-patterns:
+          - "typescript"
+      typescript:
+        patterns:
+          - "typescript"
