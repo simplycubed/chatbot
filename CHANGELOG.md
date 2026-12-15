@@ -9,6 +9,14 @@ config change.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-16
+
+### Changed
+
+- Development tooling only. The published library is unchanged from 0.1.1.
+- TypeScript stays on 6.0.3. typescript-eslint does not accept 7.x yet.
+- actions/setup-node is pinned to v7.2.0. Dependabot updates TypeScript in its own group.
+
 ## [0.1.1] - 2026-11-13
 
 ### Fixed
